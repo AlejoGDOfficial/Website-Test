@@ -5,7 +5,10 @@ const sidebar = document.getElementById('sidebar')
 
 function toggleMenu() {
     sidebar.classList.toggle('active');
-    overlay.classList.toggle('active');
+
+    const active = overlay.classList.toggle('active');
+
+    document.body.style.overflow = active ? 'hidden' : '';
 }
 
 menuBtn.addEventListener('click', toggleMenu);
