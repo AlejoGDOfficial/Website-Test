@@ -1,0 +1,29 @@
+@function --mix(--base: var(--main-color), --mix) {
+    result: color-mix(in srgb, var(--base), var(--mix));
+}
+
+@function --dark(--percent, --base: var(--main-color)) {
+    result: --mix(var(--base), black var(--percent));
+}
+
+@function --light(--percent, --base: var(--main-color)) {
+    result: --mix(var(--base), white var(--percent));
+}
+
+@function --gray(--percent, --base: var(--main-color)) {
+    result: --mix(var(--base), gray var(--percent));
+}
+
+
+:root {
+    --main-color: rgb(80, 49, 255);
+    --secondary-color: rgb(0, 179, 255);
+
+    --background-color: linear-gradient(--dark(95%), --dark(99%));
+    --header-color: linear-gradient(--dark(80%), --dark(90%));
+    --overlay-color: --dark(95%);
+    --outline-color: --gray(80%);
+    --text-color: --light(75%);
+
+    --main-transition: 0.25s ease;
+}

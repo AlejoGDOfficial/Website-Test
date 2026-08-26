@@ -2,14 +2,49 @@
 <html>
 
 <head>
-	<link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="styles/main.css">
+	<link rel="stylesheet" href="styles/overrides.css">
+	<link rel="stylesheet" href="styles/custom.css">
+	<link rel="stylesheet" href="styles/cross-platform.css">
 
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-	<script src="main.js" defer></script>
+	<script src="scripts/main.js" defer></script>
 </head>
 
 <body>
+	<header>
+		<img class="logo" src="assets/images/banner/logo.png" />
+
+		<div class="options">
+			<img class="icon clickable landscape-only" src="assets/images/icons/search.svg" />
+			<img class="icon clickable" sidebar="sidebar" src="assets/images/icons/menu.svg" />
+		</div>
+	</header>
+
+	<div class="overlay" id="overlay"></div>
+
+	<aside class="sidebar" id="sidebar">
+		<header>
+			<span>Title</span>
+
+			<img class="icon clickable" id="sidebar_close-btn" src="assets/images/icons/close.svg" />
+		</header>
+
+		<main>
+			<p1>
+				"Te da miedo <br />
+				Agarrar la pala <br />
+				Pero no te da miedo <br />
+				Meterte el dedo <br />
+				En el culo"<br /><br />
+				- Marcopiedra, 2026
+			</p1>
+		</main>
+	</aside>
+
+	<main>
+	</main>
 </body>
 
 </html>

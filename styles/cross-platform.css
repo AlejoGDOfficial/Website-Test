@@ -1,0 +1,11 @@
+@media (max-width: 768px) {
+    .landscape-only {
+        display: none !important;
+    }
+}
+
+@media (min-width: 769px) {
+    .portrait-only {
+        display: none !important;
+    }
+}

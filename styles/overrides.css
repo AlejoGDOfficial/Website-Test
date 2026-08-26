@@ -1,0 +1,61 @@
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../assets/fonts/montserrat.ttf');
+}
+
+
+* {
+    user-select: none;
+}
+
+
+p,
+h1,
+h2,
+h3,
+input,
+textarea {
+    user-select: text;
+}
+
+
+html {
+    font-family: 'Montserrat';
+
+    color: var(--text-color);
+
+    font-size: 1rem;
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+
+    background: var(--background-color);
+
+    height: 100vh;
+}
+
+
+body>header {
+    background: var(--header-color);
+
+    border-bottom: 2px solid var(--outline-color);
+
+    padding: 10px 20px;
+
+    display: flex;
+    align-items: center;
+
+    justify-content: space-between;
+}
+
+body>header .logo {
+    height: 40px;
+}
+
+body>header .options {
+    display: flex;
+    gap: 20px;
+}
