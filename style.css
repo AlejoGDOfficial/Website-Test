@@ -45,15 +45,13 @@ header {
 }
 
 header .logo {
-	height: 30px;
+	height: 40px;
 }
 
 header .icons {
 	display: flex;
 
 	gap: 20px;
-
-	align-items: center;
 }
 
 
@@ -85,6 +83,8 @@ footer {
 	flex: 1;
 }
 
+
+
 input {
 	background: rgb(50, 41, 58);
 	border-radius: 5px;
@@ -96,6 +96,17 @@ input {
 	color: white;
 
 	font-family: inherit;
+}
+
+input[type="search"]::-webkit-search-cancel-button {
+	appearance: none;
+
+	height: 16px;
+	width: 16px;
+
+	cursor: pointer;
+
+	background: url('assets/images/icons/close.svg');
 }
 
 
@@ -212,4 +223,11 @@ input {
 	border-color: rgb(123, 100, 146);
 
 	cursor: pointer;
+}
+
+
+@media screen and (max-width: 768px) {
+	.pc-only {
+		display: none !important;
+	}
 }

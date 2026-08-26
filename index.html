@@ -4,6 +4,8 @@
 <head>
 	<link rel="stylesheet" href="style.css">
 
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 	<script src="main.js" defer></script>
 </head>
 
@@ -11,11 +13,13 @@
 	<header>
 		<img class="logo" src="assets/images/banner/logo.png" />
 
-		<form class="search-bar" role="text">
-			<input type="search" placeholder="Search...">
-		</form>
-
 		<div class="icons">
+			<form class="pc-only search-bar" role="text">
+				<input type="search" placeholder="Search...">
+			</form>
+
+			<img id="search-btn" class="pc-only icon clickable" src="assets/images/icons/search.svg" />
+
 			<img id="menu-btn" class="icon clickable" src="assets/images/icons/menu.svg" />
 		</div>
 	</header>
