@@ -85,6 +85,19 @@ footer {
 	flex: 1;
 }
 
+input {
+	background: rgb(50, 41, 58);
+	border-radius: 5px;
+
+	padding: 5px 10px;
+
+	border: none;
+	outline: none;
+	color: white;
+
+	font-family: inherit;
+}
+
 
 
 .icon {
