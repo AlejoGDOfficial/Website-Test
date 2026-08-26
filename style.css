@@ -5,6 +5,12 @@
 
 
 
+* {
+	user-select: none;
+}
+
+
+
 html {
 	font-family: 'Monsterrat',
 		Arial,
@@ -81,6 +87,17 @@ footer {
 	justify-content: center;
 	display: flex;
 	flex: 1;
+}
+
+
+
+p,
+h1,
+h2,
+h3,
+input,
+textarea {
+	user-select: text;
 }
 
 
