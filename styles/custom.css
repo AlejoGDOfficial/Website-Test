@@ -20,45 +20,6 @@
 }
 
 
-.content {
-    margin: 15px 20px;
-}
-
-
-.banner {
-    position: relative;
-
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-
-    margin-bottom: 20px;
-    padding: 10px;
-
-    outline: 1px solid var(--outline-color);
-}
-
-.banner::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-
-    background-image: url('../assets/images/banner.webp');
-    background-position: center;
-    background-size: cover;
-    mask-image: linear-gradient(rgb(255, 255, 255, 0.25), transparent);
-}
-
-.banner .logo {
-    height: 15vw;
-}
-
-.banner p {
-    font-size: 2vw;
-}
-
-
 .overlay {
     position: fixed;
 
@@ -81,6 +42,7 @@
 
     pointer-events: auto;
 }
+
 
 .sidebar {
     position: fixed;
