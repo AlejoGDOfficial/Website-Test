@@ -18,12 +18,12 @@ async function loadPage(id = location.hash.slice(1) || 'home') {
 
     page = {}
 
-    const css = await fetch('/pages/' + id + '.css')
+    const css = await fetch('pages/' + id + '.css')
 
     if (css.ok) {
         page.style = document.createElement('link')
         page.style.rel = 'stylesheet'
-        page.style.href = '/pages/' + id + '.css'
+        page.style.href = 'pages/' + id + '.css'
         document.head.appendChild(page.style)
     }
 
