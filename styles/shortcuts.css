@@ -1,3 +1,17 @@
+.Center {
+    text-align: center;
+}
+
+.Row {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+}
+
 @media (max-width: 768px) {
     .landscape-only {
         display: none !important;

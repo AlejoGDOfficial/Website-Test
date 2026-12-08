@@ -6,6 +6,7 @@
 
 * {
     user-select: none;
+    box-sizing: border-box;
 }
 
 
@@ -16,6 +17,103 @@ h3,
 input,
 textarea {
     user-select: text;
+}
+
+
+button {
+    all: unset;
+
+    font-family: inherit;
+    font-size: 13px;
+
+    box-sizing: border-box;
+
+    background-color: var(--button-color);
+
+    color: inherit;
+
+    padding: 4px 8px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    border: 1px solid var(--outline-color);
+    border-radius: 5px;
+}
+
+
+select,
+select::picker(select) {
+    appearance: base-select;
+}
+
+select {
+    font-family: inherit;
+    font-size: 12px;
+
+    background: var(--button-color);
+
+    color: white;
+
+    border: 1px solid var(--outline-color);
+    border-radius: 5px;
+
+    padding: 8px;
+
+    outline: none;
+}
+
+select::picker-icon {
+    color: var(--selected-outline-color);
+
+    transition: 0.3s rotate;
+}
+
+select:open::picker-icon {
+    rotate: 180deg;
+}
+
+select::picker(select) {
+    background: inherit;
+
+    border: inherit;
+    border-radius: inherit;
+
+    transition:
+        opacity 0.2s ease,
+        translate 0.2s ease;
+
+    transition-behavior: allow-discrete;
+}
+
+select:open::picker(select) {
+    opacity: 1;
+    translate: 0 0;
+}
+
+@starting-style {
+    select:open::picker(select) {
+        opacity: 0;
+        translate: -5px;
+    }
+}
+
+
+option {
+    padding: 5px 10px;
+
+    color: var(--text-color);
+}
+
+option:checked {
+    background-color: var(--text-color);
+    color: var(--button-color);
+}
+
+option::checkmark {
+    display: none;
 }
 
 
