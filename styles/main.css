@@ -23,7 +23,8 @@
     --header-color: linear-gradient(--dark(80%), --dark(90%));
     --selected-outline-color: --light(50%);
     --button-color: --dark(75%);
-    --hover-color: --dark(50%) --overlay-color: --dark(95%);
+    --hover-color: --dark(50%, --gray(50%));
+    --overlay-color: --dark(95%);
     --outline-color: --gray(80%);
     --text-color: --light(75%);
 

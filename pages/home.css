@@ -30,3 +30,18 @@
 .banner p {
     font-size: 2vw;
 }
+
+
+select.relative {
+    font-size: 2vw;
+
+    padding: 1.2vw 2vw;
+}
+
+.relative option {
+    padding: 1vw 2vw;
+}
+
+button img {
+    height: 4vw;
+}

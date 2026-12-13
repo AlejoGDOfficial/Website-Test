@@ -48,6 +48,12 @@ button {
     border-radius: 5px;
 }
 
+button:hover {
+    background-color: var(--hover-color);
+
+    cursor: pointer;
+}
+
 
 select,
 select::picker(select) {
@@ -114,6 +120,7 @@ option {
 
 option:checked {
     background-color: var(--text-color);
+
     color: var(--button-color);
 }
 
