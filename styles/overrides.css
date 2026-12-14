@@ -144,7 +144,10 @@ body {
 
     background: var(--background-color);
 
-    height: 100vh;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
 }
 
 
@@ -168,4 +171,20 @@ body>header .logo {
 body>header .options {
     display: flex;
     gap: 20px;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    margin-top: auto;
+    background: var(--footer-color);
+    color: var(--footer-text-color);
+}
+
+footer p {
+    font-size: 12px;
+    margin: 5px;
 }

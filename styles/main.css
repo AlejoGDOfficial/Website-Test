@@ -27,6 +27,7 @@
     --overlay-color: --dark(95%);
     --outline-color: --gray(80%);
     --text-color: --light(75%);
-
+    --footer-color: linear-gradient(--dark(90%), --dark(80%));
+    --footer-text-color: --gray(50%);
     --main-transition: 0.25s ease;
 }
